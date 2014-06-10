@@ -4,7 +4,7 @@ This API is subject to change. In matter of fact, I'm currently reworking some o
 
 ### Information
 
-The classes `DirectoryPath` and `FilePath` implements implicit conversion from `System.String`. So where these values are used, a string can be used instead. No need to new up instances of these.
+The classes `DirectoryPath` and `FilePath` implement implicit conversion from `System.String`. So where these values are used, a string can be used instead. No need to new up instances of these.
 
 ### Documentation
 

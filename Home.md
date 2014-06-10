@@ -1,0 +1,50 @@
+#Cake API
+
+####Arguments
+
+```bool HasArgument(string key)```  
+```T Argument<T>(string key)```  
+```T Argument<T>(string key, T defaultValue)```  
+
+####Globbing
+
+```IEnumerable<FilePath> GetFiles(string pattern)```  
+```IEnumerable<DirectoryPath> GetDirectories(string pattern)```  
+
+####File Copying
+
+```void CopyFileToDirectory(FilePath sourceFilePath, DirectoryPath targetDirectoryPath)```  
+```void CopyFile(FilePath sourceFilePath, FilePath targetFilePath)```  
+```void CopyFiles(string pattern, DirectoryPath targetDirectoryPath)```  
+```void CopyFiles(IEnumerable<FilePath> filePaths, DirectoryPath targetDirectoryPath)```  
+
+####Directory cleaning
+
+```void CleanDirectory(DirectoryPath path)```  
+```void CleanDirectories(string pattern)```  
+```void CleanDirectories(IEnumerable<DirectoryPath> directories)```  
+
+####Directory deleting
+
+```void DeleteDirectory(DirectoryPath path, bool recursive = false)```  
+```void DeleteDirectories(IEnumerable<DirectoryPath> directories, bool recursive = false)```  
+
+####Zip
+
+```void Zip(FilePath output, DirectoryPath root)```  
+```void Zip(FilePath output, DirectoryPath root, glob)```  
+```void Zip(FilePath output, DirectoryPath root, IEnumerable<FilePath> files)```  
+
+####MSBuild
+
+```void MSBuild(FilePath solution)```  
+```void MSBuild(FilePath solution, Action<MSBuildSettings> settings)```
+
+####xUnit
+
+```void XUnit(string pattern)```  
+```void XUnit(IEnumerable<FilePath> assemblies)```  
+
+####NuGet
+
+```void NuGetPack(FilePath nuspecFilePath, NuGetPackSettings settings)```  

@@ -1,5 +1,3 @@
-##Cake API
-
 This API is subject to change. In matter of fact, I'm currently reworking some of the API calls listed here.
 
 ### Information

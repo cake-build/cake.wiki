@@ -4,7 +4,7 @@
 
 The classes `DirectoryPath` and `FilePath` implement implicit conversion from `System.String`. So where these values are used, a string can be used instead. No need to new up instances of these.
 
-### API
+### Cake API
 
 * [Arguments](https://github.com/patriksvensson/cake/wiki#arguments)
 * [Globbing](https://github.com/patriksvensson/cake/wiki#globbing)

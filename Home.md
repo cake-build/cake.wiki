@@ -59,7 +59,9 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 ####xUnit
 
 ```void XUnit(string pattern)```  
+```void XUnit(string pattern, XUnitSettings settings)```  
 ```void XUnit(IEnumerable<FilePath> assemblies)```  
+```void XUnit(IEnumerable<FilePath> assemblies, XUnitSettings settings)```
 
 ####NuGet
 

@@ -47,9 +47,9 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 
 ####Zip
 
-```void Zip(FilePath output, DirectoryPath root)```  
-```void Zip(FilePath output, DirectoryPath root, glob)```  
-```void Zip(FilePath output, DirectoryPath root, IEnumerable<FilePath> files)```  
+```void Zip(DirectoryPath rootPath, FilePath outputPath)```  
+```void Zip(DirectoryPath rootPath, FilePath outputPath, string pattern)```  
+```void Zip(DirectoryPath rootPath, FilePath outputPath, IEnumerable<FilePath> filePaths)```
 
 ####MSBuild
 

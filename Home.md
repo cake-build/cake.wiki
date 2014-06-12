@@ -6,15 +6,15 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 
 ### Cake API
 
-* [Arguments](https://github.com/patriksvensson/cake/wiki#arguments)
-* [Globbing](https://github.com/patriksvensson/cake/wiki#globbing)
-* [File Copying](https://github.com/patriksvensson/cake/wiki#file-Copying)
-* [Directory cleaning](https://github.com/patriksvensson/cake/wiki#directory-cleaning)
-* [Directory deleting](https://github.com/patriksvensson/cake/wiki#directory-deleting)
-* [Zip](https://github.com/patriksvensson/cake/wiki#zip)
-* [MSBuild](https://github.com/patriksvensson/cake/wiki#msbuild)
-* [xUnit](https://github.com/patriksvensson/cake/wiki#xunit)
-* [NuGet](https://github.com/patriksvensson/cake/wiki#nuget)
+* [Arguments](https://github.com/cake-build/cake/wiki#arguments)
+* [Globbing](https://github.com/cake-build/cake/wiki#globbing)
+* [File Copying](https://github.com/cake-build/cake/wiki#file-Copying)
+* [Directory cleaning](https://github.com/cake-build/cake/wiki#directory-cleaning)
+* [Directory deleting](https://github.com/cake-build/cake/wiki#directory-deleting)
+* [Zip](https://github.com/cake-build/cake/wiki#zip)
+* [MSBuild](https://github.com/cake-build/cake/wiki#msbuild)
+* [xUnit](https://github.com/cake-build/cake/wiki#xunit)
+* [NuGet](https://github.com/cake-build/cake/wiki#nuget)
 
 ####Arguments
 

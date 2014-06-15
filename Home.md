@@ -14,6 +14,7 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 * [Zip](https://github.com/cake-build/cake/wiki#zip)
 * [MSBuild](https://github.com/cake-build/cake/wiki#msbuild)
 * [xUnit](https://github.com/cake-build/cake/wiki#xunit)
+* [NUnit](https://github.com/cake-build/cake/wiki#nunit)
 * [NuGet](https://github.com/cake-build/cake/wiki#nuget)
 
 ####Arguments
@@ -62,6 +63,13 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 ```void XUnit(string pattern, XUnitSettings settings)```  
 ```void XUnit(IEnumerable<FilePath> assemblies)```  
 ```void XUnit(IEnumerable<FilePath> assemblies, XUnitSettings settings)```
+
+####NUnit
+
+```void NUnit(string pattern)```  
+```void NUnit(string pattern, NUnitSettings settings)```  
+```void NUnit(IEnumerable<FilePath> assemblies)```  
+```void NUnit(IEnumerable<FilePath> assemblies, NUnitSettings settings)```
 
 ####NuGet
 

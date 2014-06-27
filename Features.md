@@ -1,29 +1,18 @@
-####Build Systems
-
-* MSBuild
-
-####Unit Testing
-
-* xUnit
-* NUnit
-* MSTest
-
-####NuGet
-
-* NuGet (Restore)
-* NuGet (Pack)
-
-####Tools
-
-* ILMerge
-
-####File System
-
-* Globbing
-* File copying
-* Directory cleaning
-* Compression
-
-####Misc
-
-* Script argument handling
+1. **Build Systems**
+  - MSBuild
+2. **Unit Testing**
+  - xUnit
+  - NUnit
+  - MSTest
+3. **NuGet**
+  - NuGet (Restore)
+  - NuGet (Pack)
+4. **Tools**
+  - ILMerge
+5. **File System**
+  - Globbing
+  - File copying
+  - Directory cleaning
+  - Compression
+6. **Misc**
+  - Script argument handling

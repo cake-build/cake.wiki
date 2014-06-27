@@ -13,6 +13,6 @@
   - Globbing
   - File copying
   - Directory cleaning
-  - Compression
+  - Compression (zip)
 6. **Misc**
   - Script argument handling

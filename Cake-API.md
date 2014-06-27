@@ -1,16 +1,16 @@
 ### Cake API
 
-* [Arguments](https://github.com/cake-build/cake/wiki#arguments)
-* [Globbing](https://github.com/cake-build/cake/wiki#globbing)
-* [File Copying](https://github.com/cake-build/cake/wiki#file-Copying)
-* [Directory cleaning](https://github.com/cake-build/cake/wiki#directory-cleaning)
-* [Directory deleting](https://github.com/cake-build/cake/wiki#directory-deleting)
+* [Arguments](https://github.com/cake-build/cake/wiki/Cake-API#arguments)
+* [Globbing](https://github.com/cake-build/cake/wiki/Cake-API#globbing)
+* [File Copying](https://github.com/cake-build/cake/wiki/Cake-API#file-Copying)
+* [Directory cleaning](https://github.com/cake-build/cake/wiki/Cake-API#directory-cleaning)
+* [Directory deleting](https://github.com/cake-build/cake/wiki/Cake-API#directory-deleting)
 * [Zip](https://github.com/cake-build/cake/wiki#zip)
-* [MSBuild](https://github.com/cake-build/cake/wiki#msbuild)
-* [xUnit](https://github.com/cake-build/cake/wiki#xunit)
-* [NUnit](https://github.com/cake-build/cake/wiki#nunit)
-* [MSTest](https://github.com/cake-build/cake/wiki#mstest)
-* [NuGet](https://github.com/cake-build/cake/wiki#nuget)
+* [MSBuild](https://github.com/cake-build/cake/wiki/Cake-API#msbuild)
+* [xUnit](https://github.com/cake-build/cake/wiki/Cake-API#xunit)
+* [NUnit](https://github.com/cake-build/cake/wiki/Cake-API#nunit)
+* [MSTest](https://github.com/cake-build/cake/wiki/Cake-API#mstest)
+* [NuGet](https://github.com/cake-build/cake/wiki/Cake-API#nuget)
 
 ####Arguments
 

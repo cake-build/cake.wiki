@@ -10,6 +10,8 @@
 
 ####NuGet
 
+* NuGet (Restore)
+* NuGet (Pack)
 
 ####Tools
 
@@ -18,10 +20,10 @@
 ####File System
 
 * Globbing
-* File Copying
-* Directory Cleaning
+* File copying
+* Directory cleaning
 * Compression
 
 ####Misc
 
-* Script Arguments
+* Script argument handling

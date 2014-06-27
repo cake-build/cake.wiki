@@ -80,3 +80,5 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 ####NuGet
 
 ```void NuGetPack(FilePath nuspecFilePath, NuGetPackSettings settings)```
+```void NuGetRestore(FilePath solution)```
+```void NuGetRestore(NuGetRestoreSettings settings)```

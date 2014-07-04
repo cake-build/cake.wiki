@@ -9,7 +9,7 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 * [File Copying](https://github.com/cake-build/cake/wiki/API#file-Copying)
 * [Directory cleaning](https://github.com/cake-build/cake/wiki/API#directory-cleaning)
 * [Directory deleting](https://github.com/cake-build/cake/wiki/API#directory-deleting)
-* [Zip](https://github.com/cake-build/cake/wiki#zip)
+* [Zip](https://github.com/cake-build/cake/wiki/API#zip)
 * [MSBuild](https://github.com/cake-build/cake/wiki/API#msbuild)
 * [xUnit](https://github.com/cake-build/cake/wiki/API#xunit)
 * [NUnit](https://github.com/cake-build/cake/wiki/API#nunit)

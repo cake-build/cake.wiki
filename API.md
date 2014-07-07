@@ -15,70 +15,149 @@ The classes `DirectoryPath` and `FilePath` implement implicit conversion from `S
 * [NUnit](https://github.com/cake-build/cake/wiki/API#nunit)
 * [MSTest](https://github.com/cake-build/cake/wiki/API#mstest)
 * [NuGet](https://github.com/cake-build/cake/wiki/API#nuget)
+* [ILMerge](https://github.com/cake-build/cake/wiki/API#ilmerge)
 
 ####Arguments
 
-```bool HasArgument(string key)```  
-```T Argument<T>(string key)```  
-```T Argument<T>(string key, T defaultValue)```  
+```
+bool HasArgument(string key)
+```  
+```
+T Argument<T>(string key)
+```  
+```
+T Argument<T>(string key, T defaultValue)
+```  
 
 ####Globbing
 
-```IEnumerable<FilePath> GetFiles(string pattern)```  
-```IEnumerable<DirectoryPath> GetDirectories(string pattern)```  
+```
+IEnumerable<FilePath> GetFiles(string pattern)
+```  
+```
+IEnumerable<DirectoryPath> GetDirectories(string pattern)
+```  
 
 ####File Copying
 
-```void CopyFileToDirectory(FilePath sourceFilePath, DirectoryPath targetDirectoryPath)```  
-```void CopyFile(FilePath sourceFilePath, FilePath targetFilePath)```  
-```void CopyFiles(string pattern, DirectoryPath targetDirectoryPath)```  
-```void CopyFiles(IEnumerable<FilePath> filePaths, DirectoryPath targetDirectoryPath)```  
+```
+void CopyFileToDirectory(FilePath sourceFilePath, DirectoryPath targetDirectoryPath)
+```  
+```
+void CopyFile(FilePath sourceFilePath, FilePath targetFilePath)
+```  
+```
+void CopyFiles(string pattern, DirectoryPath targetDirectoryPath)
+```  
+```
+void CopyFiles(IEnumerable<FilePath> filePaths, DirectoryPath targetDirectoryPath)
+```  
 
 ####Directory cleaning
 
-```void CleanDirectory(DirectoryPath path)```  
-```void CleanDirectories(string pattern)```  
-```void CleanDirectories(IEnumerable<DirectoryPath> directories)```  
+```
+void CleanDirectory(DirectoryPath path)
+```  
+```
+void CleanDirectories(string pattern)
+```  
+```
+void CleanDirectories(IEnumerable<DirectoryPath> directories)
+```  
 
 ####Directory deleting
 
-```void DeleteDirectory(DirectoryPath path, bool recursive = false)```  
-```void DeleteDirectories(IEnumerable<DirectoryPath> directories, bool recursive = false)```  
+```
+void DeleteDirectory(DirectoryPath path, bool recursive = false)
+```  
+```
+void DeleteDirectories(IEnumerable<DirectoryPath> directories, bool recursive = false)
+```  
 
 ####Zip
 
-```void Zip(DirectoryPath rootPath, FilePath outputPath)```  
-```void Zip(DirectoryPath rootPath, FilePath outputPath, string pattern)```  
-```void Zip(DirectoryPath rootPath, FilePath outputPath, IEnumerable<FilePath> filePaths)```
+```
+void Zip(DirectoryPath rootPath, FilePath outputPath)
+```  
+```
+void Zip(DirectoryPath rootPath, FilePath outputPath, string pattern)
+```  
+```
+void Zip(DirectoryPath rootPath, FilePath outputPath, IEnumerable<FilePath> filePaths)
+```
 
 ####MSBuild
 
-```void MSBuild(FilePath solution)```  
-```void MSBuild(FilePath solution, Action<MSBuildSettings> settings)```
+```
+void MSBuild(FilePath solution)
+```  
+```
+void MSBuild(FilePath solution, Action<MSBuildSettings> settings)
+```
 
 ####xUnit
 
-```void XUnit(string pattern)```  
-```void XUnit(string pattern, XUnitSettings settings)```  
-```void XUnit(IEnumerable<FilePath> assemblies)```  
-```void XUnit(IEnumerable<FilePath> assemblies, XUnitSettings settings)```
+```
+void XUnit(string pattern)
+```  
+```
+void XUnit(string pattern, XUnitSettings settings)
+```  
+```
+void XUnit(IEnumerable<FilePath> assemblies)
+```  
+```
+void XUnit(IEnumerable<FilePath> assemblies, XUnitSettings settings)
+```
 
 ####NUnit
 
-```void NUnit(string pattern)```  
-```void NUnit(string pattern, NUnitSettings settings)```  
-```void NUnit(IEnumerable<FilePath> assemblies)```  
-```void NUnit(IEnumerable<FilePath> assemblies, NUnitSettings settings)```
+```
+void NUnit(string pattern)
+```  
+```
+void NUnit(string pattern, NUnitSettings settings)
+```  
+```
+void NUnit(IEnumerable<FilePath> assemblies)
+```  
+```
+void NUnit(IEnumerable<FilePath> assemblies, NUnitSettings settings)
+```
 
 ####MSTest
 
-```void MSTest(string pattern)```  
-```void MSTest(string pattern, MSTestSettings settings)```  
-```void MSTest(IEnumerable<FilePath> assemblies)```  
-```void MSTest(IEnumerable<FilePath> assemblies, MSTestSettings settings)```
+```
+void MSTest(string pattern)
+```  
+```
+void MSTest(string pattern, MSTestSettings settings)
+```  
+```
+void MSTest(IEnumerable<FilePath> assemblies)
+```  
+```
+void MSTest(IEnumerable<FilePath> assemblies, MSTestSettings settings)
+```
 
 ####NuGet
 
-```void NuGetPack(FilePath nuspecFilePath, NuGetPackSettings settings)```  
-```void NuGetRestore(FilePath solution)```  
-```void NuGetRestore(NuGetRestoreSettings settings)```
+```
+void NuGetPack(FilePath nuspecFilePath, NuGetPackSettings settings)
+```  
+```
+void NuGetRestore(FilePath solution)
+```  
+```
+void NuGetRestore(NuGetRestoreSettings settings)
+```
+
+####ILMerge
+
+```
+void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly, IEnumerable<FilePath> assemblyPaths)
+```  
+```
+void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly,
+             IEnumerable<FilePath> assemblyPaths, ILMergeSettings settings)
+```  

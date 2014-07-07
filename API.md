@@ -155,9 +155,10 @@ void NuGetRestore(NuGetRestoreSettings settings)
 ####ILMerge
 
 ```
-void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly, IEnumerable<FilePath> assemblyPaths)
+void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly, 
+             IEnumerable<FilePath> assemblyPaths)
 ```  
 ```
-void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly,
+void ILMerge(this ICakeContext context, FilePath outputFile, FilePath primaryAssembly,  
              IEnumerable<FilePath> assemblyPaths, ILMergeSettings settings)
 ```  

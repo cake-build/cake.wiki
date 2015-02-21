@@ -1,1 +1,1 @@
-Documentation can be found at [http://cake.readthedocs.org/](http://cake.readthedocs.org/).
+Documentation can be found at [http://cakebuild.net/](http://cakebuild.net/).
